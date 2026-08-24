@@ -1,0 +1,6 @@
+deployment:
+  version: IMAGE_VERSION
+  imageURL: 445516434320.dkr.ecr.us-east-1.amazonaws.com/expense/frontend
+
+hpa:
+  utilisation: 5
